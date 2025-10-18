@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Playin around</title>
+        <style>
+            div{
+                background-color: #ffe99b;
+                padding: 20px;
+                font-family: sans-serif;
+                font-weight: bold;
+                text-align: center;
+                border-radius: 8px;
+                max-width: 800px;
+                border: 2px solid black
+            }
+            body{
+                 background-color: yellowgreen;
+            }
+            p{
+                font-size: 3em;
+                padding: 20px;
+            }
+            button{
+                font-size: 20px;
+                font-weight: bold;
+                padding: 10px;
+                border: 4px solid black;
+                border-radius: 8px;
+            }
+            button:hover{
+                background-color: yellowgreen;
+                color: black;
+                animation-delay: 5ms;
+                border-radius: 8px;
+            }
+            button:active{
+                background-color: orange;
+                color: black;
+            }      
+        </style>
+    </head>
+    <body>
+        <div id="div1">
+            <p>?</p>
+            <button id="b1">Unveil Da Tato</button>
+        </div>
+        <script>
+            var btn1 = document.querySelector("button");
+            var txt1 = document.querySelector("p");
+            btn1.addEventListener("click", changee);
+            function changee(e){
+                txt1.innerText="TATO"
+            }
+        </script>
+    </body>
+</html>
